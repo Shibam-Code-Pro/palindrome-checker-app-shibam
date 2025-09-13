@@ -16,7 +16,7 @@ A smart palindrome detection application that checks if words or phrases read th
 
 ## ✨ Live Demo
 
-🌐 **[View Live Demo](https://your-live-demo-link.com)** *(Update after deployment)*
+🌐 **[View Palindrome Checker App](https://palindrome-checker-app-shibam.vercel.app)**
 
 ## 🚀 Key Features
 
